@@ -2,15 +2,15 @@
 
 ### BSc AI & Robotics Student | Aspiring Software Developer
 
-🎓 2nd Year – 3rd Semester  
+🎓 2nd Year – 4thSemester  
 🏫 Aditya Degree College  
 📊 First-Year CGPA: 8.5
 
 ### Skills
-- Python
-- Java
-- Artificial Intelligence
-- Robotics
+- Python currently learning
+- Java currently learning
+- Artificial Intelligence currently learning
+- Robotics currently learning
 - Currently Learning Software Testing & Automation
 
 ### Projects
